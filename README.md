@@ -113,8 +113,7 @@ and successfully implemented using Verilog HDL.
 
 7. Viva-Voce Questions
 1.	What is Boolean function minimization?
-2.	What is a minterm?<img width="625" height="408" alt="738694335-05d89c4f-8da5-4715-9e8b-b74aef4a743e" src="https://github.com/user-attachments/assets/8801ebd6-5893-46fd-b69e-9436a098e9b0" />
-
+2.	What is a minterm?
 3.	What is a Karnaugh map?
 4.	Why is Boolean minimization required?
 5.	What are universal gates?
