@@ -98,7 +98,8 @@ o	F
 5.	Verify that F = 1 whenever B and D are equal.
 6.	Verify that F = 0 whenever B and D are different.
 The waveform should agree with the truth table.
- 
+ <img width="625" height="408" alt="WhatsApp Image 2026-12-11 at 8 16 39 PM" src="https://github.com/user-attachments/assets/2857d42e-5c08-4d51-9b47-f3199227b943" />
+
 ### Expected Result
 The Boolean function
 F(A,B,C,D)=Σm(0,2,5,7,8,10,13,15), which simplifies to F=B'D'+BD.
@@ -107,9 +108,9 @@ and successfully implemented using Verilog HDL.
 
 ## OUTPUT
 
+<img width="748" height="237" alt="WhatsApp Image 2026-12-11 at 8 16 39 PM (1)" src="https://github.com/user-attachments/assets/09f450c4-f348-4fe5-8f93-0e3c04933daa" />
 
 
-The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
 7. Viva-Voce Questions
 1.	What is Boolean function minimization?
 2.	What is a minterm?<img width="625" height="408" alt="738694335-05d89c4f-8da5-4715-9e8b-b74aef4a743e" src="https://github.com/user-attachments/assets/8801ebd6-5893-46fd-b69e-9436a098e9b0" />
